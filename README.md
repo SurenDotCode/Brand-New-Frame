@@ -1,6 +1,9 @@
 # Brand New Frame
 
 A static pixel-art photo framer. No application backend or build step is required.
+A photo frame web app inspired around post credit scene of Spider man: brand new day 
+upload a photo size it accordingly get a cool picture out of it.
+hence Brand new frame 
 
 ## Features
 
